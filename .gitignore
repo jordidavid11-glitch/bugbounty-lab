@@ -1,0 +1,4 @@
+targets/
+*.log
+*.tmp
+.env
